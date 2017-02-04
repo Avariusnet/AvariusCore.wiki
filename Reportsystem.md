@@ -1,4 +1,4 @@
-### Automatic Player Support
+### Reportsystem
 
 * The Core includes features that will help players to play alone. 
 * There is no need for a gm-team or any supporters. 
