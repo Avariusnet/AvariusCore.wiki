@@ -1,4 +1,0 @@
-## Avarius Core
-
-
-### Features
