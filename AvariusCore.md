@@ -1,6 +1,6 @@
 ## Features
 
-### Reportsystem
+### [Reportsystem](https://github.com/AvariusProject/AvariusCore/wiki/Reportsystem)
 
 ### Characterhelper
 
