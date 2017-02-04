@@ -6,7 +6,7 @@
 
 ### Eventsystem
 
-### CustomXP
+### [Custom XP Rate](https://github.com/AvariusProject/AvariusCore/wiki/Custom-XP)
 
 ### Custom Content
 
