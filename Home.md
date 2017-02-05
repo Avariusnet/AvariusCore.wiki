@@ -4,7 +4,7 @@
 
 ### [Characterhelper](https://github.com/AvariusProject/AvariusCore/wiki/Characterhelper)
 
-### Eventsystem
+### [Event System](https://github.com/AvariusProject/AvariusCore/wiki/Eventsystem)
 
 ### [Custom XP Rate](https://github.com/AvariusProject/AvariusCore/wiki/Custom-XP)
 
