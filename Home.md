@@ -2,7 +2,7 @@
 
 ### [Reportsystem](https://github.com/AvariusProject/AvariusCore/wiki/Reportsystem)
 
-### Characterhelper
+### [Characterhelper](https://github.com/AvariusProject/AvariusCore/wiki/Characterhelper)
 
 ### Eventsystem
 
